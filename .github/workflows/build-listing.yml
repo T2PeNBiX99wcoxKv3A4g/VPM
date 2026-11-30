@@ -23,4 +23,11 @@ concurrency:
 jobs:
   build-listing:
     uses: T2PeNBiX99wcoxKv3A4g/Release-Workflows/.github/workflows/vpm_listing.yml@main
+    # The upstream action re-hashes every published zip on every run because its
+    # "already in the listing" check never matches; with a few hundred releases that
+    # makes the build fail whenever one anonymous download is rate limited.
+    # The fork fixes the check, retries transient download failures and reports the
+    # status code, so the listing only hashes releases it does not have yet.
+    with:
+      ci_repository: T2PeNBiX99wcoxKv3A4g/package-list-action
     secrets: inherit
