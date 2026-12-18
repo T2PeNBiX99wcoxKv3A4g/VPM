@@ -30,7 +30,8 @@
     "T2PeNBiX99wcoxKv3A4g/VPM.FaceEmoMMDAutoDisabler",
     "T2PeNBiX99wcoxKv3A4g/VPM.SimpleAOBlocker",
     "T2PeNBiX99wcoxKv3A4g/VPM.SimpleBlobShadow",
-    "T2PeNBiX99wcoxKv3A4g/VPM.VRCFuryDisabler"
+    "T2PeNBiX99wcoxKv3A4g/VPM.VRCFuryDisabler",
+    "T2PeNBiX99wcoxKv3A4g/VPM.UIToolkitPatches"
   ],
   "packages": []
 }
